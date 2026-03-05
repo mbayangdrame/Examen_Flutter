@@ -210,7 +210,7 @@ class _HomeScreenState extends State<HomeScreen>
                         ),
                       ),
                       const SizedBox(height: 32),
-                      // Description with enhanced styling
+
                       FadeTransition(
                         opacity: _opacityAnimation,
                         child: Container(

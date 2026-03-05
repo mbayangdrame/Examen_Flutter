@@ -80,13 +80,13 @@ class CityDetailScreen extends StatelessWidget {
         child: SingleChildScrollView(
           child: Column(
             children: [
-              // Header section with weather info
+
               Container(
                 width: double.infinity,
                 padding: const EdgeInsets.fromLTRB(32, 120, 32, 48),
                 child: Column(
                   children: [
-                    // Weather icon with glow effect
+
                     Container(
                       width: 140,
                       height: 140,
@@ -114,7 +114,7 @@ class CityDetailScreen extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: 32),
-                    // Temperature
+
                     Text(
                       '${weather.main.temp.toStringAsFixed(1)}°',
                       style: const TextStyle(
@@ -125,7 +125,7 @@ class CityDetailScreen extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: 12),
-                    // Weather main
+
                     Text(
                       mainWeather?.main ?? 'Inconnu',
                       style: const TextStyle(
@@ -136,7 +136,7 @@ class CityDetailScreen extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: 8),
-                    // Weather description
+
                     Text(
                       mainWeather?.description ?? '',
                       style: TextStyle(
